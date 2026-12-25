@@ -1,0 +1,66 @@
+name: Dhanlaxmi - Hostinger VPS Deployment
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dhanlaxmi-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy to Hostinger VPS
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Deploy Application
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          command_timeout: 20m
+
+          script: |
+            set -e
+
+            APP_DIR="/root/dhanlaxmi"
+            REPO="https://github.com/meetpatelhmt-dev/dhanlaxmi.git"
+
+            echo "Starting Dhanlaxmi deployment..."
+
+            # Clone repository if not already cloned
+            if [ ! -d "$APP_DIR/.git" ]; then
+              echo "Cloning repository..."
+              git clone "$REPO" "$APP_DIR"
+            else
+              echo "Updating repository..."
+              cd "$APP_DIR"
+              git fetch origin main
+              git reset --hard origin/main
+            fi
+
+            cd "$APP_DIR"
+
+            # Validate production environment
+            test -f docker.env
+
+            # Validate Docker Compose
+            docker compose config -q
+
+            # Build latest Docker image
+            docker compose build
+
+            # Start application
+            docker compose up -d --remove-orphans
+
+            # Verify deployment
+            docker compose ps
+
+            echo "Dhanlaxmi deployment completed successfully!"
