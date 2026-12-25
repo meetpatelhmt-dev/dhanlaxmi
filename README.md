@@ -9,3 +9,4 @@ This directory contains the Hostinger app and its separate Windows office connec
 
 This private source includes company-specific reconciliation rules and reference matches. Keep credentials, pairing keys, database files, photos, backups and generated reports outside source control. Live financial reconciliation, deployment, device testing and store submissions remain pending.
 # dhanlaxmi
+# dhanlaxmi
