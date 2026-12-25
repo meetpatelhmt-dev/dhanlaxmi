@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dhanlaxmi · Office</title>
+<style nonce="NONCE">
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 80% -50%,#113883,transparent 55%),#050608;color:#fafafa;font:16px/1.45 "Segoe UI",sans-serif;margin:0}main{width:min(92%,640px);margin:5vh auto}header{color:#b8c1d4;font-size:12px;font-weight:600;letter-spacing:.32em}h1{font:italic 46px Georgia;margin:16px 0}section{border-top:1px solid #3e4148;margin:20px 0}section div{display:flex;gap:18px;justify-content:space-between;border-bottom:1px solid #25282e;color:#bbc0cd;padding:13px 0}b{text-align:right;color:white;overflow-wrap:anywhere}input,button{border-radius:10px;border:1px solid #434956;background:#10131a;color:white;font:inherit;padding:12px;width:100%;min-height:48px}form{display:grid;gap:10px;grid-template-columns:1fr 1fr}button{cursor:pointer;font-weight:600}button:disabled{opacity:.5;cursor:default}#sync{background:linear-gradient(165deg,#709aff,#134cec 45%,#1038ad 80%,#366aff);border-color:#567cff;margin:12px 0;font-size:18px}small{color:#adb4c2}progress{width:100%;accent-color:#3063ff}p{overflow-wrap:anywhere}dialog{background:#10131a;color:white;border:1px solid #547cff;border-radius:14px;max-width:420px}dialog::backdrop{background:#000b}@media(max-width:470px){form{grid-template-columns:1fr}h1{font-size:36px}}
+</style><main><header>DHANLAXMI / OFFICE</header><h1>Tally Connector</h1><small>Manual sync only · Read-only access</small>
+<section><div>Company<b id="company">—</b></div><div>Cloud<b id="cloud">Not checked</b></div><div>Tally<b id="tally">Not checked</b></div><div>Last successful sync<b id="last">—</b></div></section>
+<form id="login"><input id="user" autocomplete="username" placeholder="Admin username" required><input type="password" id="pw" autocomplete="current-password" placeholder="Password" required><button>Check connection</button><button type="button" id="exit">Sign out</button></form>
+<button id="refresh">Recheck connection</button><p id="message" role="status">Sign in with your Admin account.</p><progress hidden></progress><button disabled id="sync">Sync Latest Data</button><small>Keep this window and the connector running until the sync finishes.</small>
+<dialog><h2 id="title"></h2><p id="detail"></p><button id="dismiss">Close</button></dialog></main>
+<script nonce="NONCE">
+const el=id=>document.getElementById(id);
+let syncing=false;
+async function call(path,body={}){
+ const r=await fetch('/'+path,{method:'POST',headers:{'X-Window':'NONCE','Content-Type':'application/json'},body:JSON.stringify(body)});
+ if(!r.ok)throw Error('Please check the connector and retry.');
+ return r.json()
+}
+async function status(){
+ try{
+ const s=await call('status');
+ for(const k of ['company','tally','cloud'])el(k).textContent=s[k]||'—';
+ el('last').textContent=s.last?new Date(s.last).toLocaleString('en-IN',{timeZone:'Asia/Kolkata'})+' IST':'—';
+ el('message').textContent=s.status;
+ document.querySelector('progress').hidden=!s.busy;
+ document.querySelectorAll('form button').forEach(b=>b.disabled=s.busy);
+ el('sync').disabled=!s.ready||s.busy;
+ if(s.busy){setTimeout(status,900);return}
+ if(syncing){syncing=false;el('title').textContent=s.result==='success'?'Sync completed':'Sync needs attention';el('detail').textContent=s.status;document.querySelector('dialog').showModal()}
+ }catch{el('sync').disabled=true;el('message').textContent='Connector not responding. Reopen it and check the last sync.'}
+}
+async function act(path,data){
+ el('sync').disabled=true;
+ try{await call(path,data);syncing=path==='sync'}catch{syncing=false}
+ await status()
+}
+el('login').onsubmit=e=>{e.preventDefault();act('check',{username:el('user').value,password:el('pw').value});el('pw').value=''};
+el('refresh').onclick=()=>act('refresh');el('sync').onclick=()=>act('sync');el('exit').onclick=()=>act('logout');el('dismiss').onclick=()=>document.querySelector('dialog').close();status();
+</script></html>

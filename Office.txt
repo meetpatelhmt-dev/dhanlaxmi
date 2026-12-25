@@ -1,0 +1,7 @@
+DHANLAXMI | Windows connector · V60 pilot
+Extract Dhanlaxmi_Office beside test_data on the office server. Keep the previous version and data untouched. Uses the existing portable Python or a compatible Windows Python 3.11+ installation.
+Run Desktop_Shortcut.bat once if desired. Open_Connector.bat opens the connector in your browser.
+Before cloud setup, use preview only. Do not enter live credentials. No database is required here.
+After secure deployment, the administrator runs Pair_Office.ps1 as the intended Windows operator. Keep the pairing key private. Do not send credentials in chat.
+Open Tally with the verified company, then open the connector. Sign in as Admin and choose Check connection. Confirm the company and last sync before clicking Sync Latest Data. Leave the connector running. A review message requires investigation. If interrupted, check history before another manual run. Sign out and close the window when finished. No schedules or automatic retry.
+This pilot has been exercised with simulated data. Physical office pairing and live figures still require verification.

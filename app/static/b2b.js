@@ -1,0 +1,22 @@
+/* Automatic source category. No receipt approval or seed-sale inference. */
+function b2bSummary(t){
+ const b=t.b2b_collection;if(!b||!['admin','accounts'].includes(S.user.role))return '';
+ const amount=n=>n===null||n===undefined?'Not recorded':money(n);
+ const h=S.user.role==='admin'?t.bank_hold:null;
+ const bank=h?panel('Unidentified Bank Receipts',money(h.total)+' | '+(t.daily_through?'Provisional':'Latest saved')+' company receipts for the selected month',`<div class="panel-body">Excluded from dealer ageing and achievement. Included in Receipt Register gross. A reassigned receipt moves to the dealer after sync.${h.rows?.length?'<details><summary>View '+h.rows.length+' receipts</summary>'+h.rows.map(r=>'<p>'+esc(r.date)+' | Receipt '+esc(r.number)+' | '+money(r.amount)+'</p>').join('')+'</details>':''}</div>`):'';
+ return bank+panel('Company receipt overview','Automatic source categories · dealer / HQ targets stay separate',`<div class="panel-body"><div class="stats">${stat('Dealer net collections',amount(b.dealer_net),'Existing dealer receipts less confirmed cheque returns')}${stat('Outside dealer network',amount(b.outside_network_receipts),'Incoming Receipt vouchers outside Sundry Debtors · no approval required')}${stat('Receipt Register incoming total',amount(b.source_receipt_total),'All saved Receipt vouchers · gross, before cheque returns')}</div><p>${b.closed?'Closed month · frozen figures':b.status==='daily'?'Provisional · unmatched payments excluded':b.status==='ready'||b.status==='accepted'?'Accepted saved figures':'Previous accepted figures · source or calculation may be pending'}. ${b.coverage_from?'Coverage '+esc(b.coverage_from)+' to '+esc(b.coverage_to)+'. ':''}Bank clearance is not certified.</p><p>Outside receipts can include B2B payments, deposits or other incoming money. This category does not add them to dealer achievement or classify them as seed sales. Outgoing supplier / production payments do not reduce these incoming receipt totals.</p>${b.legacy_closed_unrecorded?'<p>The automatic outside category was not recorded when this older month was closed. No retrospective amounts were added.</p>':''}${b.legacy_approved_b2b_receipts!==null&&b.legacy_approved_b2b_receipts!==undefined?'<p>Previously frozen B2B amount: '+money(b.legacy_approved_b2b_receipts)+'. Historical decisions are retained.</p>':''}</div>`);
+}
+function b2bPanel(t){
+ const b=t.b2b_collection;if(!b||!['admin','accounts'].includes(S.user.role))return '';
+ return b2bSummary(t)+panel('Outside dealer network — receipts','Automatically shown after a successful saved collection calculation.',`<div class="panel-body"><label>Find outside receipt <input type="search" id="outside-search" placeholder="Party, receipt number or narration"></label><div id="outside-receipts"></div><div class="toolbar"><button class="btn" id="outside-prev">Previous 100</button><button class="btn" id="outside-next">Next 100</button></div><p class="detail-text">These are source Receipt amounts. Receipt Register gross totals and dealer net collections use different bases when cheque returns or other voucher families exist.</p></div>`);
+}
+function bindB2B(t){
+ const b=t.b2b_collection;if(!b||!['admin','accounts'].includes(S.user.role)||!$('#outside-receipts'))return;
+ let offset=0;const rows=b.rows||[];
+ const draw=()=>{
+  const q=($('#outside-search').value||'').toLowerCase(),found=rows.filter(r=>(r.name+' '+r.number+' '+r.narration).toLowerCase().includes(q));offset=Math.min(offset,Math.max(0,Math.floor((found.length-1)/100)*100));
+  $('#outside-receipts').innerHTML=`<p>${found.length} outside receipts · showing ${found.length?offset+1:0}–${Math.min(offset+100,found.length)}</p>`+table(['Date / receipt','Outside party / bank','Incoming amount'],found.slice(offset,offset+100).map(r=>`<tr><td>${esc(r.date)} · ${esc(r.number)}</td><td>${esc(r.name)}<span class="minor">${esc(r.bank)}</span><details><summary>Source details</summary>${esc(r.narration)}${table(['Ledger','Side','Amount'],(r.parties||[]).map(p=>`<tr><td>${esc(p.name)}</td><td>${p.amount<0?'Dr':'Cr'}</td><td>${money(Math.abs(p.amount))}</td></tr>`))}</details></td><td>${money(r.amount)}</td></tr>`));
+  $('#outside-prev').disabled=offset===0;$('#outside-next').disabled=offset+100>=found.length;
+ };
+ $('#outside-search').oninput=()=>{offset=0;draw();};$('#outside-prev').onclick=()=>{offset=Math.max(0,offset-100);draw();};$('#outside-next').onclick=()=>{offset+=100;draw();};draw();
+}

@@ -1,0 +1,41 @@
+# Single worker. Publish only on host loopback; Caddy terminates TLS.
+# Put review.sqlite3 in the host data directory before first start.
+# cloud_start.py refuses a sample store.
+
+services:
+  dhanlaxmi:
+    build: .
+    image: dhanlaxmi-v60:local
+    container_name: dhanlaxmi-v60
+    restart: unless-stopped
+    env_file:
+      - docker.env
+    environment:
+      DHANLAXMI_DATA: /data
+      DHANLAXMI_HOST: 0.0.0.0
+      DHANLAXMI_APP_PORT: "18845"
+    volumes:
+      - /var/lib/dhanlaxmi:/data
+    ports:
+      - "127.0.0.1:18845:18845"
+    mem_limit: 1536m
+    cpus: 1.0
+    pids_limit: 256
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-B",
+          "-c",
+          "import urllib.request; req=urllib.request.Request('http://127.0.0.1:18845/api/health', headers={'Host':'dhanlaxmi.sellerstrustnetwork.com'}); urllib.request.urlopen(req, timeout=4)",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s

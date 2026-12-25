@@ -1,0 +1,54 @@
+V59 | Configurable performance and payment follow-up
+
+Installation
+Close the previous app terminal. Extract once. Place V59 beside the existing
+test_data and test_data_compact directories. Keep both data directories and the
+old program folder intact. Run V59\CHECK_SAVED.bat, then V59\START_V59.bat.
+Start with saved data. No full sync, backup or separate data import is needed.
+A normal successful Admin incremental sync can update the evidence later.
+
+Performance
+Choose Monthly, Season or Annual. The month selects the April to March year.
+Admin can preview scoring settings for the selected report and apply them to all
+periods. Existing marks are calculated when viewed with the current revision.
+Open reports check for rule revisions once a minute. Use Show results after
+syncs or edits. History contains earlier rules. Scores are provisional.
+Each officer sees their own current assigned groups. Managers see their assigned
+team within current access. Admin sees all assigned officers. Accounts has no
+personal scorecard access. Historical reports also use current HQ ownership.
+
+Rates and targets
+Set target dates in Seasonal sales. In Performance choose Season, then expand
+Product details. Enter the original billing rupees per packet by HQ, product and
+season and save changed rates. Use matching packet sizes. Rates are scoring
+inputs only. One value is supported per HQ, product and season. Where billing
+rates varied, confirm a representative value with management first. Missing
+rates, missing evidence and overlapping periods can produce N/A. No automatic
+packet prices are inferred. Annual seasons are selected by start date.
+Net includes IPT. Return percentages use returned packets divided by supply.
+Return points are weighted by supplied value, achievement by target value.
+Per-product achievement caps are configurable. Red crop flags do not change marks.
+
+Recovery
+Monthly credit is full for overdue recoveries and bills reaching the due age
+that month, including amounts paid ahead. Annual credit uses actual payment
+timing. Opening payments receive 25 percent by default. Credits reduce debt
+without counting as receipts. Unverified dealers are listed for review and
+can hold the collection mark and annual total at N/A. Review the bill rows.
+Use Collections > Payment follow-up or the monthly Performance page. The
+oldest approved scheduled amounts are covered first by eligible receipts from
+their month onward. Missed residuals stay flagged until a revised date is
+entered or collected. No reason or accuracy score. The original plan is retained.
+Reminders and escalation are on-screen flags in Performance. No external messages.
+Do not duplicate an unpaid commitment as a fresh plan in another month.
+The latest saved coverage controls missed dates. Earlier views use current
+revisions. Check partial payments and bounces before relying on the follow-up list.
+
+Farmer meetings
+Officers set an initial own monthly farmer meeting target in Field activities.
+A State Head or Admin can revise it. Choose Farmer meeting, village, product
+and a camera photo. The browser needs camera permission on localhost or HTTPS.
+V59 does not request GPS. The app stores the meeting photo after submission.
+The original attendance and marks rules still apply. Submitted and approved
+farmer meetings with photos count against matching targets. A rejection
+removes credit. The approved-only operational report remains separate.

@@ -1,0 +1,103 @@
+/* Dhanlaxmi field theme */
+:root{color-scheme:dark;--ink:#f5f5f7;--muted:#babbc3;--line:#37393e;--bg:#000;--primary:#3063ff;--blue:#538cff}
+body,body .layout,body .main,body .content,body .login-shell,body .login-main,body .sidebar,body .topbar,body dialog,body .modal-head,body .modal-body,body .inbox54{background:#030405;color:#f5f5f7}
+body{font:15px/1.42 Inter,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;margin:0}
+body :is(h1,h2,h3,.page-heading h1,.panel h2,.login-main h1){font:italic 500 clamp(25px,3vw,34px)/1.13 Georgia,serif;color:white;margin:16px 0}
+body h3,body .panel h2{font-size:22px}
+body :is(p,label,td,th,.minor,.subtext,.eyebrow,.breadcrumb,summary,.login-foot,.panel-body,.toolbar,.stat,.notice,.scoreGrid,.scoreGrid div,.nav-label,.user-block,.sidebar-foot,.status-line){color:#d1d3db}
+body :is(.panel,.panel-body,.panel-head,.stat,.card,.notice,.warning,.toolbar,.scoreGrid div,details,summary,.collection-group,.collection-group-body,.drawer,.inbox54 article,.bellhead,.bellnav,table,thead,th,td,tr,.modal-head,.login-main form,.form-actions,.table-wrap,.account-settings,.user-block,.sidebar-foot,.login-story){background:#08090b!important;border-color:#36373c!important;box-shadow:none}
+body :is(.stat strong,.stat b,.stat .value,td,.nav button,.nav-label,.scoreGrid strong,.login-main label,.modal-body label,.user-name,summary,th){color:#f6f6fa!important}
+body :is(.error,.scoreWarn,.miss){color:#ff8477!important}
+body .up{color:#ffbf4e}
+body small{color:#b4b6bd;font:13px/1.5 Inter,"Segoe UI",sans-serif;display:block}
+body :is(input:not([type=checkbox],[type=radio]),select,textarea){color:#fff;background:#101216;border:1px solid #424651;border-radius:10px;min-height:48px;max-width:100%;min-width:0;padding:10px;font-size:16px}
+body button{font:inherit;color:inherit;cursor:pointer;min-height:48px;touch-action:manipulation}
+body :is(button.btn,.btn.primary,.btn.ghost,.btn.danger,button[type=submit],.btn.pendingButton){background:repeating-linear-gradient(0deg,#fff1 0 1px,transparent 1px 3px),linear-gradient(110deg,#022aa8,#1655fa 33%,#0738ca 58%,#155dff 89%,#022694)!important;color:#f9fbff!important;border:1px solid #398fff!important;box-shadow:inset 0 1px 1px #98d8ff88,inset 0 -2px 3px #021f8399;text-shadow:0 1px 2px #011f59;font-size:16px;font-weight:600;border-radius:11px;min-height:48px;padding:10px 14px;max-width:100%;white-space:normal}
+body button:active{transform:scale(.985)}body button:disabled{opacity:.6}
+body .nav button.active,body .nav button:hover{background:#112852!important}
+body .pill{color:white;background:#263145}
+body .login-story{background:#000!important}body .login-story:after{display:none}
+body .login-main{max-width:520px;width:100%;margin:auto;padding:24px}
+.login-main .brand58,.login-main .seed58,.sprout,.wheat,.medal,.cotton{display:block;background-repeat:no-repeat;pointer-events:none}
+.brand58{background-image:url('/access.png');width:98px;height:87px;background-size:contain;background-image:url(/icon.png);background-position:center;margin:auto}
+.seed58{background-image:url('/access.png');aspect-ratio:465/255;background-size:330.32% auto;background-position:50% 42%;margin:14px 0}
+.login-main #login-form .btn{width:100%;margin:6px 0}
+.login-main #login-form~*{display:none}
+.byline,.dock{display:none}
+body .topbar{border-color:#34363c}
+body .scoreGrid{grid-template-columns:repeat(auto-fit,minmax(142px,1fr))}
+body .scoreGrid strong{display:block;font-size:21px}
+body .moreLinks{display:grid;gap:10px}
+body .modal-body{overflow-wrap:anywhere}
+#meetingPhoto :is(video,img){width:100%;max-height:44dvh;object-fit:contain}
+body dialog.dateWheel{width:min(100vw,520px);border-radius:22px 22px 0 0;margin:auto auto 0;max-width:100%;padding:14px 12px calc(14px + env(safe-area-inset-bottom));background:#16171b}
+.dateWheel header,.ledger,.ageChoice,.monthPick{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.roll{height:240px;overflow:auto;padding:96px 0;scroll-snap-type:y mandatory;overscroll-behavior:contain;mask-image:linear-gradient(transparent,#000 38% 62%,transparent)}
+.roll button{display:block;width:100%;height:48px;scroll-snap-align:center;background:none;border:0;font-size:18px}
+.roll button.picked{background:#383941;color:white;border-radius:10px;font-weight:bold}
+.compact .layout,.compact .main,.compact .content{display:block;min-width:0;width:100%;max-width:100%;margin:0;background:black}
+.compact .content{padding:0 16px calc(98px + env(safe-area-inset-bottom));box-sizing:border-box}
+.compact .sidebar,.compact #menu,.compact .breadcrumb,.compact .topbar .pendingButton{display:none!important}
+.compact .topbar:has(.byline){display:flex;position:relative;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;height:auto;justify-content:space-between;flex-wrap:nowrap;gap:6px;z-index:2}
+.compact .byline{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;min-width:0}
+.byline img{width:48px;height:48px;object-fit:contain}
+body.compact .bell54.btn{font-size:14px;min-width:54px}
+.compact .dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:20;background:#020203;border-top:1px solid #323438;padding-bottom:env(safe-area-inset-bottom)}
+.dock button{min-height:68px;font-size:11px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;background:none;border:0;padding:0;position:relative}
+.dock [aria-current]:before{content:"";position:absolute;top:0;height:4px;background:#2457ff;border-radius:3px;width:55%}
+.compact h1{font-size:32px}.compact h2{font-size:26px}
+.monthPick input{width:auto}
+.ledger,.ageChoice{font-size:15px;border:0;border-bottom:1px solid #343538;padding:10px 0;width:100%;background:none}
+.ledger b,.ageChoice b{margin-left:auto;font-weight:600;font-size:16px}
+.hero58{position:relative;isolation:isolate;padding:24px 0;min-height:185px;margin:12px 0;border-block:1px solid #38393c}
+.hero58 small{letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:white;max-width:53%}
+.hero58 strong{display:block;font-size:clamp(24px,6.9vw,32px);line-height:1.35;margin:12px 0;width:fit-content;max-width:100%;text-shadow:0 2px 5px black;background:#0009}
+.hero58 p{max-width:63%;margin:6px 0}.hero58 progress{width:55%;height:6px;accent-color:#154bff}
+.sprout,.wheat,.medal{background-image:url('/field.png');position:absolute;right:0;isolation:isolate;z-index:-1}
+.sprout{background-size:695% auto;background-position:59.3% 22.5%;width:min(42%,160px);aspect-ratio:221/308;top:9px;max-height:90%;mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.cover58{position:relative;isolation:isolate;display:block;width:100%;border:0;border-block:1px solid #37393e;background:#000;text-align:left;padding:24px 39% 24px 0!important;font:italic 23px Georgia,serif!important;min-height:125px;margin:12px 0}
+.cover58 span{display:block;color:white;margin-top:8px;font:600 19px 'Segoe UI',sans-serif}
+.wheat,.medal{top:50%;transform:translateY(-50%);width:min(39%,145px);aspect-ratio:1.1}
+.wheat{background-size:690% auto;background-position:99% 54.2%}
+.medal{background-size:780% auto;background-position:97.8% 78.3%}
+.follow58,.seasonBtns,.tabs58,.actions{display:flex;align-items:center;gap:6px;justify-content:space-between;flex-wrap:wrap;margin:12px 0}
+.follow58 button,.tabs58 button{background:none;border:0;padding:4px 0;font-size:14px}
+.follow58 strong{display:block;font:40px Georgia,serif}.follow58 button:first-child strong{color:#ff8477}.follow58 button:nth-child(2) strong{color:#ffc349}
+.tabs58{border-bottom:1px solid #393a40}
+.tabs58 .active{border-bottom:4px solid #1447ff}
+.mobileReport>.btn{display:block;width:100%;margin:10px 0}
+.mobileReport select,#find58,#seasons{width:100%;margin:8px 0}
+body details.dealer,body details.crop,body .crop details{padding:0;margin:0;border:0;border-radius:0;background:black!important}
+body .dealer summary,body .crop summary{background:#000!important;padding:16px 0;display:block;cursor:pointer;border:0;border-bottom:1px solid #52545a}
+.dealer summary:before,.crop summary:before{content:'⌄';float:right;color:#aec8ff}.dealer[open]>summary:before,.crop [open]>summary:before,.crop[open]>summary:before{content:'⌃'}
+.dealer summary strong{font-size:19px}
+.dealer summary .ledger{border:none;padding:3px 0}
+.dealer summary small{font-size:14px}
+.cropRow{display:grid;grid-template-columns:1.25fr repeat(3,1fr);gap:4px;text-align:right;font-size:14px}
+.cropRow>:first-child{text-align:left}.crop details{margin-left:10px!important}
+body.compact .seasonBtns button{padding:6px 9px;font-size:14px;flex:1}
+body.compact :is(.toolbar,.form-grid,.schedule-row,.stats,.form-actions,.page-heading){display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.compact :is(.toolbar,.form-grid,.stats,.schedule-row)>*{flex:1 1 150px;min-width:0;max-width:100%}
+.compact :is(.panel,.panel-body,dialog,.toolbar,.field,.form-grid,.page-heading,.form-actions,details,summary,.table-wrap,.inbox54,.modal-body){max-width:100%;min-width:0;box-sizing:border-box}
+.compact .table-wrap{overflow-x:auto}.compact dialog{width:calc(100vw - 16px);max-height:92dvh;overflow:auto}
+.compact .modal-body{padding:12px}
+@media(max-width:365px){.compact .content{padding-inline:12px}.tabs58 button,.cropRow{font-size:12px}.compact .dock button{font-size:10px}.compact .topbar .byline{font-size:15px}}
+
+
+.hero58 progress::-webkit-progress-value{background:#174dff}
+.hero58 progress::-webkit-progress-bar{background:#3d4148}
+body.compact .topbar .bell54.btn{display:flex;align-items:center;gap:5px}
+.compact .byline small{max-height:40px;overflow:auto}
+.compact .inbox54 .bellnav{display:flex;flex-wrap:wrap}
+.compact .inbox54 :is(article,.bellhead,.bellnav){color:white}
+body .login-main h1{font-size:36px}
+.compact .mobileReport>h1{margin-bottom:8px}
+.compact .mobileReport>.monthPick{font-size:14px}
+.compact .mobileReport .hero58 small{min-height:36px}
+.compact #modal-content{min-width:0}
+.compact .mobileReport>.ledger{padding:12px 0}
+.compact #scoreQuery{display:grid;grid-template-columns:1fr}
+.compact .scoreGrid{display:grid;grid-template-columns:1fr}
+.compact .scoreGrid>div{display:flex;align-items:center;justify-content:space-between}
+.compact .scoreGrid>div:has(strong):last-child{border-color:#2c56d1}
+

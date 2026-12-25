@@ -1,0 +1,496 @@
+[
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-000065b8",
+    "amount": 23532000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00024151",
+      "revision": "357152",
+      "date": "2026-09-19",
+      "number": "1676",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00024154",
+      "revision": "357153",
+      "date": "2026-09-19",
+      "number": "331",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00002b49",
+    "amount": 20300000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000220e5",
+      "revision": "349170",
+      "date": "2026-04-29",
+      "number": "270",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000220e8",
+      "revision": "349172",
+      "date": "2026-04-29",
+      "number": "45",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00006711",
+    "amount": 17200000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002313b",
+      "revision": "349646",
+      "date": "2026-07-10",
+      "number": "1050",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002313c",
+      "revision": "349647",
+      "date": "2026-07-10",
+      "number": "218",
+      "kind": "Payment"
+    },
+    "proof": "owner_confirmed_bank_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00002b29",
+    "amount": 15700000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000220b1",
+      "revision": "349174",
+      "date": "2026-04-28",
+      "number": "250",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000220b2",
+      "revision": "349175",
+      "date": "2026-04-28",
+      "number": "41",
+      "kind": "Payment"
+    },
+    "proof": "owner_confirmed_bank_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00000835",
+    "amount": 13652800,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025631",
+      "revision": "368126",
+      "date": "2026-12-05",
+      "number": "2617",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002561c",
+      "revision": "368127",
+      "date": "2026-12-05",
+      "number": "527",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00002973",
+    "amount": 12659400,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025630",
+      "revision": "368095",
+      "date": "2026-12-05",
+      "number": "2616",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002561d",
+      "revision": "368096",
+      "date": "2026-12-05",
+      "number": "528",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00002a06",
+    "amount": 10484300,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025635",
+      "revision": "368115",
+      "date": "2026-12-05",
+      "number": "2621",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025620",
+      "revision": "368116",
+      "date": "2026-12-05",
+      "number": "531",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-0000393c",
+    "amount": 10000000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002567e",
+      "revision": "368291",
+      "date": "2026-12-08",
+      "number": "2649",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025677",
+      "revision": "368294",
+      "date": "2026-12-08",
+      "number": "547",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00002b16",
+    "amount": 9968400,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025633",
+      "revision": "368102",
+      "date": "2026-12-05",
+      "number": "2619",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002561b",
+      "revision": "368104",
+      "date": "2026-12-05",
+      "number": "526",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00003d55",
+    "amount": 8148800,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025636",
+      "revision": "368121",
+      "date": "2026-12-05",
+      "number": "2622",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002561a",
+      "revision": "368122",
+      "date": "2026-12-05",
+      "number": "525",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00004e15",
+    "amount": 7470000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00023521",
+      "revision": "354346",
+      "date": "2026-07-31",
+      "number": "1290",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00023524",
+      "revision": "354347",
+      "date": "2026-07-31",
+      "number": "247",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00004e93",
+    "amount": 7400000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025634",
+      "revision": "368107",
+      "date": "2026-12-05",
+      "number": "2620",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025621",
+      "revision": "368108",
+      "date": "2026-12-05",
+      "number": "532",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00001e7b",
+    "amount": 7000000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000220e4",
+      "revision": "349168",
+      "date": "2026-04-29",
+      "number": "269",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000220e7",
+      "revision": "349351",
+      "date": "2026-04-29",
+      "number": "44",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00001e7b",
+    "amount": 7000000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002563c",
+      "revision": "368123",
+      "date": "2026-12-05",
+      "number": "2628",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025625",
+      "revision": "368124",
+      "date": "2026-12-05",
+      "number": "536",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00006604",
+    "amount": 5000000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000250f6",
+      "revision": "363156",
+      "date": "2026-10-30",
+      "number": "2140",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000250f7",
+      "revision": "363157",
+      "date": "2026-10-30",
+      "number": "432",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00006604",
+    "amount": 5000000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000253cb",
+      "revision": "367075",
+      "date": "2026-11-18",
+      "number": "2360",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000253ca",
+      "revision": "367076",
+      "date": "2026-11-18",
+      "number": "467",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00000ae3",
+    "amount": 4770700,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025632",
+      "revision": "368100",
+      "date": "2026-12-05",
+      "number": "2618",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002561f",
+      "revision": "368101",
+      "date": "2026-12-05",
+      "number": "530",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00004ff2",
+    "amount": 4446000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002563a",
+      "revision": "368113",
+      "date": "2026-12-05",
+      "number": "2626",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025623",
+      "revision": "368114",
+      "date": "2026-12-05",
+      "number": "534",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00002b04",
+    "amount": 3760000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025639",
+      "revision": "368105",
+      "date": "2026-12-05",
+      "number": "2625",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025624",
+      "revision": "368106",
+      "date": "2026-12-05",
+      "number": "535",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00003dbc",
+    "amount": 2500000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000255bb",
+      "revision": "367892",
+      "date": "2026-12-02",
+      "number": "2577",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000255af",
+      "revision": "367893",
+      "date": "2026-12-02",
+      "number": "500",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-000038f2",
+    "amount": 2970000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002563b",
+      "revision": "368119",
+      "date": "2026-12-05",
+      "number": "2627",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025622",
+      "revision": "368120",
+      "date": "2026-12-05",
+      "number": "533",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00002b39",
+    "amount": 2600000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00023241",
+      "revision": "353833",
+      "date": "2026-07-15",
+      "number": "1071",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00023242",
+      "revision": "349403",
+      "date": "2026-07-15",
+      "number": "226",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00002b2c",
+    "amount": 2500000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000253f1",
+      "revision": "367131",
+      "date": "2026-11-19",
+      "number": "2370",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-000253e6",
+      "revision": "367132",
+      "date": "2026-11-19",
+      "number": "470",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00006bb7",
+    "amount": 1500000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00023dc8",
+      "revision": "354344",
+      "date": "2026-08-24",
+      "number": "1457",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00023dca",
+      "revision": "354345",
+      "date": "2026-08-24",
+      "number": "294",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00004e3f",
+    "amount": 3000000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00022edc",
+      "revision": "349316",
+      "date": "2026-06-17",
+      "number": "873",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00022edd",
+      "revision": "348573",
+      "date": "2026-06-17",
+      "number": "167",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  },
+  {
+    "party": "1ce5c26c-322d-475d-a0e6-3c5346324003-00004e3f",
+    "amount": 6100000,
+    "receipt": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-00025637",
+      "revision": "368117",
+      "date": "2026-12-05",
+      "number": "2623",
+      "kind": "Receipt"
+    },
+    "payment": {
+      "guid": "1ce5c26c-322d-475d-a0e6-3c5346324003-0002561e",
+      "revision": "368118",
+      "date": "2026-12-05",
+      "number": "529",
+      "kind": "Payment"
+    },
+    "proof": "unique_bank_cheque_reference"
+  }
+]

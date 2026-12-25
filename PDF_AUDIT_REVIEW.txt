@@ -1,0 +1,80 @@
+V55 evidence review - 22 December 2026
+
+Five group-wise Tally PDFs were scanned using Library text extraction.
+Maharashtra 600 pages; Odisa 3; Andhra Pradesh 154; Telangana 222;
+Surendranagar 69. Total 1,048 pages.
+
+Best-effort regex extraction recognised 4,363 voucher header rows:
+1,375 sale, 721 return, 655 receipt, 580 credit note, 1 debit note,
+1 payment and 1,030 journal. 4,355 printed product lines were captured.
+These are extraction counts, not reconciled register totals. Some page
+headers, blank amounts and wrapped rows are incomplete. In particular,
+375 receipts had one recognisable labelled electronic reference under the
+initial extraction. The absence of a repeated reference does not establish
+that all receipts are unique. The PDF reports are not Tally Edit Log.
+
+The existing CN Calculator audit groups returns across different dealers
+with the same date, product, packing, quantity, unit and item amount.
+The same broad grouping generated 165 candidate groups in the five reports.
+Do not treat these as actual duplicate vouchers. It also includes missing
+supply and excess returns review rules that are excluded from this app.
+
+V54-like equal-day/party/amount/item-signature screening produced 10
+candidate groups: 6 sales, 3 returns, 1 receipt. The receipt candidate
+is a concrete reason to suppress equal-amount-only warnings:
+Maharashtra p168, 26 Aug, vouchers 1469 and 1470, Rs 10,000 each,
+against MH/26-27/361, but separate UPI RRNs (818918496363 and
+563795767333). Bank settlement is not independently verified.
+
+PDF linked-rate screening: 180 returns had one matching in-report bill
+reference and all extracted return products matched its product/unit lines.
+Two apparent differences were identified. A bill adjustment reference alone
+does not prove the supply batch being returned; confirm actual original bills.
+
+Telangana p99, Pragathi Traders, Kukkadam, Nalgonda:
+GJ/26-27/0823 dated 18 Jun 2026, Peddy Res. Karishma (5X10KG),
+250 pkt at Rs 700. Return TS/SRN/26-27/339 dated 28 Sep 2026,
+70 pkt at Rs 1,050, against that reference. Difference Rs 24,500.
+
+Telangana p187, Sri Satyanarayana Swamy Fertilizers Seeds&Pesticides, Kundaram:
+TS/26-27/461, same product, printed Rs 1,050.
+Return TS/SRN/26-27/333 dated 28 Sep 2026, 10 pkt at Rs 700 against
+the bill. Difference Rs 3,500 below linked invoice rate.
+
+Both require accounting clarification. The report also shows Gujarat-series
+and TS-series invoices in the Telangana group, with rates of 700 and 1050.
+Do not infer an approved statewide rate or assume errors from group alone.
+
+V55 rules:
+- Explicit Gujarat, Maharashtra and TS & AP invoice types recognised.
+- Receipt duplicates need reused voucher number/type or independently
+  identified bank reference; same amount/date/bill is insufficient.
+- Cross-dealer same product/quantity/amount alone does not alert.
+- Same-dealer sales/returns with different voucher numbers require a
+  complete identical item signature on the same date and equal amounts.
+  Remain possible duplicates because legitimate repeats can exist.
+- Credit/debit notes with different voucher numbers require same date,
+  same dealer/amount, same nonempty linked bill set and descriptive
+  identical narration. Separate discounts remain valid.
+- Strong bank evidence uses labelled electronic transfer references or
+  recognisable electronic bank allocation, including the observed UPI RRN
+  narration pattern. Unqualified V54 instrument-number evidence is not
+  reused as electronic proof. Missing references mean reduced coverage.
+- Return rate alerts require a unique single referenced bill, compatible
+  complete item lines and known quoted units, with rate difference in
+  either direction. Multiple/unidentified supply is left unchecked.
+- Dealer billing alert requires at least 3 other distinct dealers and 80%
+  agreement in identical item/unit, state, invoice type and pricing window.
+  This is a conservative comparison threshold, not an approved rate list.
+  Same-day by default; configured pricing windows still supported. Sale
+  alerts evaluate after the accepted batch is indexed; no historical replay.
+- Existing edit, cancellation, deletion, notification and permission paths
+  are retained. No changes to financial calculation or live Tally data.
+
+Live qualification required for additional read-only XML bank and
+bill-allocation fields and all custom voucher types. This release does not
+seed the live database from PDF extracts or create historical notifications.
+Prior unsynced/unobserved sales and receipts may be unavailable for alert
+comparisons. Old V54 alerts are preserved; new rules apply to future events.
+Production security, ageing, collection, seasonal mapping and accounting
+clarifications are still pending.
